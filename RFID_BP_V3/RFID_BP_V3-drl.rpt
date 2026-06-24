@@ -1,0 +1,26 @@
+Drill report for RFID_BP_V3.kicad_pcb
+Created on 2026-06-04T09:19:54
+
+Copper Layer Stackup:
+    =============================================================
+    L1 :  F.Cu                      front
+    L2 :  B.Cu                      back
+
+
+Drill file 'RFID_BP_V3-PTH-drl.gbr' contains
+    plated through holes:
+    =============================================================
+    T1  0.300mm  0.0118"  (71 holes))
+    T2  0.302mm  0.0119"  (21 holes))
+    T3  0.600mm  0.0236"  (4 holes)  (with 4 slots)
+    T4  1.000mm  0.0394"  (2 holes))
+
+    Total plated holes count 98
+
+
+Drill file 'RFID_BP_V3-NPTH-drl.gbr' contains
+    unplated through holes:
+    =============================================================
+    T1  0.650mm  0.0256"  (2 holes))
+
+    Total unplated holes count 2
